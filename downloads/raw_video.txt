@@ -1,0 +1,14 @@
+--- SCRIPT ---
+(Hook) Have you ever wondered about what if the moon disappeared?
+
+        (Fact Explanation) Well, the truth is fascinating. What If The Moon Disappeared?? is a complex topic, but here's a quick rundown.
+        [Pause for visuals]
+        It all starts with...
+        [Pause for visuals]
+        And that's how it works!
+
+        (CTA) If you found this interesting, subscribe for more daily facts!
+
+--- VISUAL PROMPTS ---
+- (Fact Explanation) Well, the truth is fascinating. What If The Moon Disappeared?? is a complex topic, but here's a quick rundown.
+- It all starts with...
